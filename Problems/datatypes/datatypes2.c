@@ -16,5 +16,3 @@ int main()
     printf("money spent on buying gifts = %.2f \n ",gifts);
     return 0;
 }
-
-// I AM NOT DONE
