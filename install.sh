@@ -1,32 +1,31 @@
 #!/usr/bin/env bash
+# Build the C-lings exercise runner in this directory.
+# The repository is already cloned; this script does not clone or delete sources.
 
-echo "Let's get you set up with C-Lings!"
+set -euo pipefail
 
+cd "$(dirname "$0")"
+
+echo "Let's get you set up with C-lings!"
 echo "Checking requirements..."
-flag=-1
-if [ -x "$(command -v gcc)" ]
-then
-    echo "GCC is installed.."
-    flag=0
-    
-elif [ -x "$(commnad -v clang)" ]
-then 
-    echo "Clang is installed"
-    flag =1
-else
-    echo "Install GCC or Clang"
-    exit
-fi
-echo "Cloning into C-Lings.."
 
-git clone https://github.com/Chatterjee-31/C-lings.git
-
-if [ "$flag" -eq 0 ]
-then
-    cd C-lings | gcc compile.c -o compile
+if command -v gcc >/dev/null 2>&1; then
+    CC=gcc
+    echo "GCC is installed."
+elif command -v clang >/dev/null 2>&1; then
+    CC=clang
+    echo "Clang is installed."
 else
-    cd C-lings | clang compile.c -o compile
+    echo "Install GCC or Clang, then run this script again."
+    exit 1
 fi
-rm compile.c
-rm instal.sh
-echo "All done! Time to explore C-lings"
+
+echo "Building the exercise runner..."
+"$CC" -std=c11 -Wall -Wextra -Werror -o compile compile.c
+
+echo
+echo "All done. Start the exercises with:"
+echo "  ./compile watch"
+echo
+echo "Check every exercise without the prompts with:"
+echo "  ./compile verify"
