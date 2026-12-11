@@ -6,14 +6,15 @@
 #include <stdio.h>
 int main()
 {
-    int boatfare = 450.50;
-    int royalcloth = 8000.60;
-    int food = 600.20;
-    int gifts = 10000.00;
-    printf("money spent on travel = % \n",boatfare);
-    printf("money spent to buy clothes = %  \n",royalcloth);
-    printf("money spent on food = % \n",food);
-    printf("money spent on buying gifts = % \n ",gifts);
+    double boatfare = 450.50;
+    double royalcloth = 8000.60;
+    double food = 600.20;
+    double gifts = 10000.00;
+    printf("money spent on travel = %.2f \n",boatfare);
+    printf("money spent to buy clothes = %.2f  \n",royalcloth);
+    printf("money spent on food = %.2f \n",food);
+    printf("money spent on buying gifts = %.2f \n ",gifts);
     return 0;
 }
-//I AM NOT DONE!
+
+// I AM NOT DONE

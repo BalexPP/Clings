@@ -10,11 +10,11 @@ int main()
     printf("enter total number of subjects\n");
     scanf("%d", &NumSub);
     printf("enter marks in subjects:\n");
-    for (...........) //enter conditions
-
+    for (int i = 0; i < NumSub; i++) //enter conditions
     {
         //scan individual marks and aggregate
+        scanf("%d", &marks);
+        aggregate += marks;
     }
     printf("aggregate of marks is %d\n", aggregate);
-
-    //I AM NOT DONE!
+}

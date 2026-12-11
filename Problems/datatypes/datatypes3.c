@@ -4,15 +4,13 @@
 
 
 
-#include<stdio.h>
+#include <stdio.h>
 int main (){
     float Salanio = 5.1235455486;
     float Salerio = 5.12354545887787;
     float Gratiano = 2.321478569458213;
-    printf("%\n",Salanio);
-    printf("%\n",Salerio);
-    printf("%\n", Gratiano);
+    printf("%.10f\n",Salanio);
+    printf("%.10f\n",Salerio);
+    printf("%.10f\n", Gratiano);
     return 0;
 }
-
-//I AM NOT DONE!

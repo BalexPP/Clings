@@ -9,12 +9,10 @@
 #include <stdio.h>
 int main()
 {
-    datatype A = +33;
-    datatype B = +9;
-    datatype O = +37;
-    datatype AB = +3;
+    int A = +33;
+    int B = +9;
+    int O = +37;
+    int AB = +3;
 
-    printf(" The percentage of population having A+ are %, B+ are %, O+ are %, AB+ are %", A, B, O, AB); //put correct format specifier
+    printf(" The percentage of population having A+ are %d, B+ are %d, O+ are %d, AB+ are %d", A, B, O, AB); //put correct format specifier
 }
-
-// I AM NOT DONE!

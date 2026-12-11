@@ -1,12 +1,12 @@
 // Solve error
 // For hint type "hint"
 
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-	int 1st = 99;
-    char 2nd = 95
-    float 3rd = 93
-	printf("%d %d %d",1st, 2nd, 3rd);
+	int first = 99;
+    char second = 'A';
+    float third = 93.89;
+	printf("%d %c %f",first, second, third);
 	return 0;
 }

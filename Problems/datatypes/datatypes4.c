@@ -7,12 +7,11 @@
 
 int main()
 {
-    datatype englishmarks = 'd';
-    datatype mathsmarks = 'X';
-    datatype sciencemarks = 'V';
-    datatype HCGmarks = 'a';
-    datatype artmarks = 'Z'
-    printf("the marks are % ,% ,% ,% ,% \n", englishmarks, mathsmarks, sciencemarks, HCGmarks,artmarks);
+    char englishmarks = 'd';
+    char mathsmarks = 'X';
+    char sciencemarks = 'V';
+    char HCGmarks = 'a';
+    char artmarks = 'Z';
+    printf("the marks are %c ,%c ,%c ,%c ,%c \n", englishmarks, mathsmarks, sciencemarks, HCGmarks,artmarks);
     return 0;
 }
-// I AM NOT DONE!
