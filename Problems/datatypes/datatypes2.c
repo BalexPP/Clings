@@ -6,15 +6,13 @@
 #include <stdio.h>
 int main()
 {
-    double boatfare = 450.50;
-    double royalcloth = 8000.60;
-    double food = 600.20;
-    double gifts = 10000.00;
+    float boatfare = 450.50f;
+    float royalcloth = 8000.60f;
+    float food = 600.20f;
+    float gifts = 10000.00f;
     printf("money spent on travel = %.2f \n",boatfare);
     printf("money spent to buy clothes = %.2f  \n",royalcloth);
     printf("money spent on food = %.2f \n",food);
     printf("money spent on buying gifts = %.2f \n ",gifts);
     return 0;
 }
-
-// I AM NOT DONE
