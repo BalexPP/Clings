@@ -9,22 +9,21 @@ int main()
 {
     int marks[5] = {100, 88, 86, 97, 90};
     int *ptr = marks;
-    while (.........) //condition to run it till second last element using pointer
+    while (ptr <= &marks[3]) //condition to run it till second last element using pointer
     {
-        if (........) //condition to determine even or odd position
+        int index = ptr - marks;
+        if (index % 2 == 0) { //even
+            *ptr = *ptr - 4;
+        }
 
-            /* code */
-
-            else
-
-                /* code */
-
-                ptr = ptr + 1;
+        else { //odd
+            *ptr = *ptr - 3;
+        }
+        ptr++;
     }
     for (int i = 0; i < 5; i++)
     {
-        printf("the updated marks are %d", marks[i]);
+        printf("the updated marks are %d\n", marks[i]);
     }
     return 0;
 }
-//I AM NOT DONE!
