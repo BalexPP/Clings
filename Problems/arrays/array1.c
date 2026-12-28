@@ -6,34 +6,34 @@
 
 int main()
 {
-    XXXXX; //declare the data structure required
-
     int NumSub;
     int i;
     int aggregate = 0;
     printf("enter the number of subjects: \n");
-    scanf("%d\n", &NumSub);
+    scanf("%d", &NumSub);
+    printf("--------------------------\n");
+    if (NumSub <= 0) return 1;
 
-    for (........................)
+    int marks[NumSub]; //declare the data structure required
+
+    for (i = 0; i < NumSub; i++)
     {
-
         //scan the required data structure that holds the marks obtained
+        scanf("%d", &marks[i]);
     }
 
     printf("\nPrinting marks obtained: \n\n");
 
-    for (...........................)
+    for (i = 0; i < NumSub; i++)
     {
-        // print marks obtained
+        printf("%d\n", marks[i]);
     }
 
-    for (........................)
+    for (i = 0; i < NumSub; i++)
     {
-
-        //calculate the aggregate
+        aggregate += marks[i];
     }
     printf("\nTotal marks obatained is : %d\n", aggregate);
 
     return 0;
 }
-//I AM NOT DONE!
