@@ -21,14 +21,14 @@ int main()
     scanf("%d", &missingchromo);
     printf("Enter the element position : ");
     scanf("%d", &position);
-    
+
     // arrange place for elephant's chromosome number at 5th position//
-    
-    for (............)
+    for (int i = numorganisms; i > position-1; i--)
     {
-        
+        //printf("[%d]: %d\n", i, chromosomes[i]);
+        chromosomes[i] = chromosomes[i-1];
+        printf("[%d]: %d\n", i, chromosomes[i]);
         //shift elements to right
-    
     }
 
     // Insert elephant chromosome number at given position and increment size of the array//
@@ -36,14 +36,11 @@ int main()
     numorganisms++;
 
     // Print array after inserting//
-
     printf("chromosome numbers of human beings, rat, dog, cat, elephant, potato, butterfly respectively : \n");
-    for (............)
+    for (int i = 0; i < numorganisms-1; i++)
     {
-        printf("%d\n", chromosomes[i]);
+        printf("%d | %d\n", i, chromosomes[i]);
     }
 
     return 0;
 }
-
-//I AM NOT DONE!
